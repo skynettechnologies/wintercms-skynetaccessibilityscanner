@@ -1,0 +1,23 @@
+{
+    "name": "skynettechnologies/skynetaccessibilityscanner",
+    "type": "skynetaccessibilityscanner-plugin",
+    "description": "skynetaccessibilityscanner",
+    "keywords": ["winter", "cms", "skynetaccessibilityscanner", "plugin"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Skynet Technologies USA LLC",
+            "email": "hello@skynettechnologies.com",
+            "role": "Founder"
+        }
+    ],
+    "require": {
+        "php": ">=5.4",
+        "composer/installers": "~1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Skynettechnologies\\Skynetaccessibilityscanner\\": ""
+        }
+    }
+}
